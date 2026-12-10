@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Red Scaft Uploader</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Red Scaft Uploader</h1>
+  <p class="lead">A private command-line tool that uploads videos to the owner's own YouTube channels.</p>
+
+  <h2>What it does</h2>
+  <p>Red Scaft Uploader is a personal publishing tool used by the creator of the Red Scaft YouTube channel.
+     It runs only on the owner's computer and uses the YouTube Data API to:</p>
+  <ul>
+    <li>upload a finished video and its Shorts to the owner's channel;</li>
+    <li>set the title, description, tags, thumbnail, subtitles and playlist;</li>
+    <li>set the privacy status (private, unlisted, public) or a scheduled publish time;</li>
+    <li>post a comment from the channel under its own videos.</li>
+  </ul>
+
+  <h2>Who can use it</h2>
+  <p>The tool is not offered to the public. It is used only with YouTube channels owned or managed by its author.
+     There is no website login, no user accounts and no server.</p>
+
+  <h2>Google sign-in</h2>
+  <p>The tool asks Google for permission to manage the owner's YouTube account
+     (<code>youtube.upload</code> and <code>youtube.force-ssl</code>).
+     The access token is stored only on the owner's computer and is never sent anywhere except to Google's APIs.
+     Read the <a href="privacy.html">Privacy Policy</a> for details.</p>
+
+  <footer>
+    <a href="privacy.html">Privacy Policy</a> ·
+    <a href="https://github.com/kushinar09/Youtube-Uploader/issues">Contact</a>
+  </footer>
+</main>
+</body>
+</html>
